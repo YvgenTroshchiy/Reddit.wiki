@@ -1,1 +1,1 @@
-/Users/yvgen/Documents/Work/_personal/Reddit/images/sample.png
+![](/Users/yvgen/Documents/Work/_personal/Reddit/images/sample.png)
