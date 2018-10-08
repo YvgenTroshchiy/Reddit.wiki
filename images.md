@@ -1,0 +1,1 @@
+/Users/yvgen/Documents/Work/_personal/Reddit/images/sample.png
